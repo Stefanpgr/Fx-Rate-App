@@ -12,7 +12,7 @@ Backend implementation for the FX trading assessment.
 - Helmet security headers
 - Global rate limiting (`@nestjs/throttler`)
 - Swagger
-- SMTP (optional) for OTP emails
+- SMTP for OTP emails
 
 ## Features Implemented
 
